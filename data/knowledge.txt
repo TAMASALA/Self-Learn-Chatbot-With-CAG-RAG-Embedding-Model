@@ -1,0 +1,51 @@
+We provide industry-level training in Data Science, Machine Learning, and Full Stack Development.
+
+Machine Learning course includes:
+Supervised learning, Unsupervised learning, NLP, Deep Learning, and real-world projects.
+
+Tools covered:
+Python, NumPy, Pandas, Scikit-learn, TensorFlow, Keras, and AWS deployment.
+
+Course duration:
+5 months with practical sessions and live projects.
+
+Course fees:
+Machine Learning: 30000 INR
+Data Science: 45000 INR
+Full Stack: 40000 INR
+
+Mode of learning:
+Online live classes with recorded sessions available.
+
+Placement support:
+Resume building, mock interviews, and job referrals included.
+
+Projects include:
+Predictive analytics, chatbots, recommendation systems, image classification, NLP models.
+
+Eligibility:
+Beginners, students, and working professionals can enroll.
+
+Batch details:
+Weekend and weekday batches available.
+
+Certification:
+Industry-recognized certification provided after course completion.
+
+Internships:
+Top-performing students will get internship opportunities.
+
+Contact:
+Phone: +91-77414787873
+
+Location:
+Hyderabad, Madhapur.
+
+Extra benefits:
+1-year access to course materials and lifetime doubt support.
+
+Teaching methodology:
+Hands-on practical approach with real-world use cases.
+
+Success rate:
+Over 85% students placed successfully.

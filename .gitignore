@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env
+.env
+
+# Data
+data/memory.json
+
+# Models
+models/
+*.bin
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# VS Code
+.vscode/
+
+# Cache
+.cache/
