@@ -1,30 +1,80 @@
+# --------------------
 # Python
+# --------------------
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.so
 
-# Env
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# --------------------
+# Environment Variables
+# --------------------
 .env
+.env.*
+*.env
 
-# Data
+# --------------------
+# Data / Memory Files
+# --------------------
 data/memory.json
 
-# Models
+# --------------------
+# Models & Embeddings
+# --------------------
 models/
 *.bin
+*.pt
+*.pth
 
-# OS
-.DS_Store
+# SentenceTransformer cache (optional)
+.cache/
+~/.cache/
 
+# --------------------
 # Logs
+# --------------------
 *.log
+logs/
 
+# --------------------
+# OS Files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
 # Docker
+# --------------------
 *.pid
 
-# VS Code
-.vscode/
+# --------------------
+# Build / Dist
+# --------------------
+build/
+dist/
+*.egg-info/
 
-# Cache
-.cache/
+# --------------------
+# Misc
+# --------------------
+*.sqlite3
+*.db
